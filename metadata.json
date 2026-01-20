@@ -1,0 +1,5 @@
+{
+  "name": "MacroScope AI",
+  "description": "An intelligent macro-environment analysis platform that uses Gemini and Google Search to evaluate PESTEL factors (Political, Economic, Social, Technological, Environmental, and Legal) for any business segment.",
+  "requestFramePermissions": []
+}
